@@ -1,0 +1,20 @@
+{
+  "name": "cibuildwheel",
+  "package": "cibuildwheel",
+  "version": "1.0.0",
+  "title": "مكتبة cibuildwheel — مكتبة cibuildwheel للغة APL للغة APL",
+  "description": "مكتبة cibuildwheel للغة APL. كلمات عربية للغة APL تلف حزمة cibuildwheel.",
+  "entry": "cibuildwheel_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "cibuildwheel"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "cibuildwheel"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-cibuildwheel"
+}
